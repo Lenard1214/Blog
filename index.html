@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tinta | Főoldal</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center py-3 gap-2">
+            <a href="index.html" class="brand">Tinta</a>
+            <nav class="d-flex flex-wrap gap-3">
+                <a href="index.html" class="active">Főoldal</a>
+                <a href="blog.html">Blog</a>
+                <a href="uj-bejegyzes.html">Új bejegyzés</a>
+                <a href="mentett.html">Mentett</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <section class="hero text-center">
+                <p class="eyebrow">Személyes blog</p>
+                <h1>Gondolatok, jegyzetek, történetek.</h1>
+                <p class="lead">Egyszerű, letisztult hely olvasásra és írásra. Böngéssz a bejegyzések között, értékeld a kedvenceidet, vagy írj egy sajátot.</p>
+                <div class="d-flex justify-content-center flex-wrap gap-2">
+                    <a href="blog.html" class="btn btn-dark">Bejegyzések olvasása</a>
+                    <a href="uj-bejegyzes.html" class="btn btn-outline-dark">Új bejegyzés írása</a>
+                </div>
+            </section>
+
+            <section class="block">
+                <h2 class="section-title">Kiemelt cikkek</h2>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="kiemelt"></div>
+            </section>
+
+            <section class="block">
+                <h2 class="section-title">Legújabb bejegyzések</h2>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="legujabb"></div>
+                <p class="text-center mt-5"><a href="blog.html" class="btn btn-outline-dark">Összes bejegyzés</a></p>
+            </section>
+
+            <section class="block about">
+                <h2 class="section-title">Az oldalról</h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <h3>Böngészés</h3>
+                        <p>Keress a címek és szövegek között, vagy szűrj szerző és olvasottság szerint.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h3>Értékelés</h3>
+                        <p>Jelöld meg, mit olvastál el, és adj csillagos értékelést a bejegyzésekre.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h3>Saját írás</h3>
+                        <p>Írj új bejegyzést, amit a rendszer elment egy távoli szerverre.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <p class="mb-0">© 2026 Tinta. A bejegyzések a JSONPlaceholder szolgáltatásból érkeznek.</p>
+        </div>
+    </footer>
+    <script src="js/scripts.js"></script>
+    <script>loadHome();</script>
+</body>
+</html>
