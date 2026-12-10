@@ -19,3 +19,40 @@
             </div>
         </nav>
     </header>
+    <main>
+        <div class="ketto">
+            <section class="doboz felig">
+                <h2>Elérhetőségek</h2>
+                <p><strong>E-mail:</strong> bloglog@example.com</p>
+                <p><strong>Telefon:</strong> +36 1 234 5678</p>
+                <p><strong>Cím:</strong> 1234 Budapest, Minta utca 1.</p>
+                <p><strong>Ügyfélfogadás:</strong> hétköznap 9-16 óra</p>
+            </section>
+            <section class="doboz felig">
+                <h2>Ötletdoboz</h2>
+                <p>Mit írnál még a BlogLogra? Dobd be az ötletedet!</p>
+                <textarea id="otlet" class="mezo" placeholder="Az ötletem..."></textarea>
+                <button type="button" class="gomb" onclick="otletKuldes()">Ötlet beküldése</button>
+                <p id="otletuzenet" class="uzenet"></p>
+            </section>
+        </div>
+        <section class="urlapdoboz">
+            <h2>Kapcsolatfelvétel</h2>
+            <label class="cimke" for="nev">Név</label>
+            <input type="text" id="nev" class="mezo" placeholder="A neved">
+            <label class="cimke" for="email">E-mail</label>
+            <input type="email" id="email" class="mezo" placeholder="pelda@email.hu">
+            <label class="cimke" for="uzenetszoveg">Üzenet</label>
+            <textarea id="uzenetszoveg" class="mezo nagymezo" placeholder="Ide írd az üzeneted..."></textarea>
+        </section>
+        <div class="gombsor">
+            <button type="button" class="gomb sorgomb" onclick="kapcsolatKuldes()">Küldés</button>
+        </div>
+        <p id="uzenet" class="uzenet"></p>
+    </main>
+    <footer>
+        <p>BlogLog - minden jog fenntartva.</p>
+    </footer>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
