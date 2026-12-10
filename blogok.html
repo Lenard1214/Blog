@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogLog - Blog böngészés</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="blogoldal">
+    <header>
+        <nav class="menu">
+            <a href="index.html" class="logo">BlogLog</a>
+            <div class="linkek">
+            <a href="blogok.html" class="menulink aktiv">Blog böngészés</a>
+            <a href="ujblog.html" class="menulink">Új blog</a>
+            <a href="felhasznaloi.html" class="menulink">Userek blogjai</a>
+            <a href="kapcsolat.html" class="menulink">Kapcsolat</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="doboz cimdoboz">
+            <h1>Blog böngészés</h1>
+            <p>Az összes blog egy helyen. Keress, szűrj, jelöld meg az elolvasottakat és értékeld őket.</p>
+        </section>
+        <div class="szurosor">
+            <input type="text" id="kereses" class="keresomezo" placeholder="Keresés a blogok között..." oninput="lista.kiir()">
+            <select id="kategoria" class="valaszto" onchange="lista.kiir()">
+                <option value="mind">Minden kategória</option>
+                <option value="Technológia">Technológia</option>
+                <option value="Utazás">Utazás</option>
+                <option value="Életmód">Életmód</option>
+                <option value="Sport">Sport</option>
+                <option value="Étel">Étel</option>
+            </select>
+            <select id="allapot" class="valaszto" onchange="lista.kiir()">
+                <option value="mind">Olvasott és olvasatlan</option>
+                <option value="olvasott">Csak olvasott</option>
+                <option value="olvasatlan">Csak olvasatlan</option>
+            </select>
+        </div>
+        <p id="darab" class="darab"></p>
+        <p id="uzenet" class="uzenet"></p>
+        <div id="blogok" class="racs">
+        </div>
+    </main>
+    <footer>
+        <p>BlogLog - minden jog fenntartva.</p>
+    </footer>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
