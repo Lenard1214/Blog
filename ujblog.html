@@ -19,3 +19,36 @@
             </div>
         </nav>
     </header>
+    <main>
+        <section class="doboz cimdoboz">
+            <h1>Új blog írása</h1>
+            <p>Írd meg a blogodat, és publikáld a szerverre.</p>
+        </section>
+        <section class="urlapdoboz">
+            <h2>Blogbejegyzés</h2>
+            <label class="cimke" for="cim">Cím</label>
+            <input type="text" id="cim" class="mezo" placeholder="A blog címe">
+            <label class="cimke" for="szerzo">Szerző</label>
+            <input type="text" id="szerzo" class="mezo" placeholder="A neved">
+            <label class="cimke" for="kategoria">Kategória</label>
+            <select id="kategoria" class="mezo">
+                <option value="Technológia">Technológia</option>
+                <option value="Utazás">Utazás</option>
+                <option value="Életmód">Életmód</option>
+                <option value="Sport">Sport</option>
+                <option value="Étel">Étel</option>
+            </select>
+            <label class="cimke" for="tartalom">Tartalom</label>
+            <textarea id="tartalom" class="mezo nagymezo" placeholder="Ide írd a blog szövegét..."></textarea>
+        </section>
+        <div class="gombsor">
+            <button type="button" class="gomb sorgomb" onclick="blogKuldes()">Publikálás</button>
+        </div>
+        <p id="uzenet" class="uzenet"></p>
+    </main>
+    <footer>
+        <p>BlogLog - minden jog fenntartva.</p>
+    </footer>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
