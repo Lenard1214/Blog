@@ -24,4 +24,30 @@
             <h1>Userek blogjai</h1>
             <p>Itt csak azok a blogok látszanak, amelyeket a látogatók publikáltak.</p>
         </section>
-        
+        <div class="szurosor">
+            <input type="text" id="kereses" class="keresomezo" placeholder="Keresés a blogok között..." oninput="lista.kiir()">
+            <select id="kategoria" class="valaszto" onchange="lista.kiir()">
+                <option value="mind">Minden kategória</option>
+                <option value="Technológia">Technológia</option>
+                <option value="Utazás">Utazás</option>
+                <option value="Életmód">Életmód</option>
+                <option value="Sport">Sport</option>
+                <option value="Étel">Étel</option>
+            </select>
+            <select id="allapot" class="valaszto" onchange="lista.kiir()">
+                <option value="mind">Olvasott és olvasatlan</option>
+                <option value="olvasott">Csak olvasott</option>
+                <option value="olvasatlan">Csak olvasatlan</option>
+            </select>
+        </div>
+        <p id="darab" class="darab"></p>
+        <p id="uzenet" class="uzenet"></p>
+        <div id="blogok" class="racs">
+        </div>
+    </main>
+    <footer>
+        <p>BlogLog - minden jog fenntartva.</p>
+    </footer>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
