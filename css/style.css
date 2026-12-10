@@ -1,106 +1,241 @@
-@import
-    url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
 body {
+    margin: 0;
     font-family: "Inter", sans-serif;
-    line-height: 1.6;
-    color: #111;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-}
-
-main {
-    flex: 1;
-}
-
-.container {
-    max-width: 1080px;
-}
-
-a {
-    color: #4f46e5;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #222222;
+    background: white;
+    overflow-x: hidden;
 }
 
 header {
-    border-bottom: 1px solid #e8e8e8;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    border-bottom: 1px solid #000000;
+    padding: 14px 24px;
 }
 
-.brand {
-    font-size: 1.4rem;
+.menu {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    font-size: 26px;
     font-weight: 700;
-    color: #111;
+    color: #222222;
     text-decoration: none;
 }
 
-nav a {
-    color: #7a7a7a;
+.linkek {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    flex: 1;
+    margin-left: 48px;
+    display: flex;
+    justify-content: space-around;
+    gap: 12px;
+}
+
+.menulink {
+    color: #222222;
     text-decoration: none;
-    border-bottom: 2px solid transparent;
+    padding: 6px 10px;
+    border-radius: 4px;
 }
 
-nav a:hover,
-nav a.active {
-    color: #111;
-    border-bottom-color: #111;
+.aktiv {
+    font-weight: 600;
 }
 
-h1,
-h3 {
-    letter-spacing: -0.03em;
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 24px;
 }
 
-
-.asd1 h1 {
-    font-size: clamp(2.2rem, 6vw, 3.6rem);
-    font-weight: 700;
-    line-height: 1.1;
+h1 {
+    font-size: 34px;
 }
 
-.asd1 p {
-    max-width: 560px;
-    margin: 1.5rem auto 2rem;
-    color: #7a7a7a;
+h2 {
+    font-size: 26px;
 }
 
-.btn {
-    border-radius: 999px;
+.doboz {
+    background: #f4f4f4;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    padding: 12px;
+    margin-bottom: 32px;
 }
 
-.card {
-    border-radius: 14px;
-    border-color: #e8e8e8;
+.cimmm {
+    text-align: center;
+    margin-bottom: 24px;
+}
+.racs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 280px);
+    gap: 20px;
+}
+.kartya {
+    background: #f4f4f4;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    padding: 18px;
+    overflow-wrap: break-word;
 }
 
-.card:hover {
-    border-color: #111;
+.kartyacim {
+    margin: 0 0 6px 0;
+    font-size: 18px;
 }
 
-.read {
-    opacity: 0.6;
+.olvasott {
+    background: #e2e2e2;
+    border-left: 6px solid #3a8f5c;
 }
 
-.form-control,
-.form-select {
-    border-radius: 10px;
-    padding: 0.6rem 0.9rem;
+.adat {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    color: #555555;
 }
 
-.article {
-    max-width: 720px;
+.csillagok {
+    margin: 10px 0;
 }
 
-.article .text {
-    font-size: 1.1rem;
-    white-space: pre-line;
+.csillag {
+    font-size: 26px;
+    color: #d9921c;
+    cursor: pointer;
+    margin-right: 2px;
 }
 
-.form-box {
-    max-width: 640px;
+.gomb {
+    display: inline-block;
+    background: #333333;
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
 }
 
+.gomb:hover {
+    background: #000000;
+}
+
+.szurosor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.keresomezo {
+    flex: 2;
+    min-width: 200px;
+    padding: 10px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+}
+
+.valaszto {
+    flex: 1;
+    min-width: 150px;
+    padding: 10px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+}
+
+.darab {
+    margin: 0 0 20px 0;
+    color: #555555;
+}
+
+.urlapdoboz {
+    max-width: 580px;
+    margin: 0 auto 24px auto;
+    background: #f4f4f4;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    padding: 24px;
+}
+
+.cimke {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+.mezo {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 16px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    background: rgb(255, 255, 255);
+}
+
+.nagymezo {
+    min-height: 200px;
+    resize: vertical;
+}
+
+.gombsor {
+    max-width: 580px;
+    margin: 0 auto;
+    display: flex;
+    gap: 16px;
+}
+
+.sorgomb {
+    flex: 1;
+}
+
+.torlesgomb {
+    background: #afafaf;
+    color: #222;
+}
+
+.torlesgomb:hover {
+    background: #999999;
+}
+
+.uzenet {
+    min-height: 28px;
+    margin: 16px 0;
+    text-align: center;
+    font-weight: 600;
+}
+
+.siker {
+    color: #1d833a;
+}
+
+.hiba {
+    color: #be2419;
+}
 footer {
-    border-top: 1px solid #e8e8e8;
-    color: #7a7a7a;
-    font-size: 0.85rem;
+    border-top: 1px solid #999999;
+    padding: 20px;
+    text-align: center;
+    color: #555555;
 }
