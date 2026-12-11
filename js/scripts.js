@@ -17,7 +17,6 @@ async function betoltes(forras) {
     try {
         lista.BLOGOK = forras == "api" ?
             await szerver.blogok() : await szerver.sajatBlogok();
-
         lista.kiir();
     } catch (hiba) {
         alert(hiba.message);

@@ -93,19 +93,10 @@ class Blog {
             osztaly = "kartya olvasott";
             gomb = "Mégsem olvastam";
         }
-
-        var csillagok = "";
-
-        for (var i = 1; i <= 5; i++) {
-            var jel = i <= this.getErtekeles() ? "★" : "☆";
-            csillagok += `<span class="csillag" onclick="lista.pontoz('${this.kulcs}',${i})">${jel}</span>`;
-        }
-
         return `<div class="${osztaly}">
         <h3 class="kartyacim">${this.getCim()}</h3>
         <p class="adat">${this.getSzerzo()} | ${this.getKategoria()}</p>
         <p>${this.getTartalom()}</p>
-        <p class="csillagok">${csillagok}</p>
         <button type="button" class="gomb"
             onclick="lista.olvas('${this.kulcs}')">
             ${gomb}

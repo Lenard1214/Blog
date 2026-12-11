@@ -37,8 +37,5 @@ class BlogLista {
         }
 
         document.querySelector("#blogok").innerHTML = kod;
-
-        var darab = document.querySelector("#darab");
-        if (darab != null) darab.innerHTML = "Találatok: " + szam;
     }
 }
