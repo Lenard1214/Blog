@@ -12,14 +12,11 @@ class Szerver {
             eredmeny.push(new Blog("api" + p.id, p.title,
                 "Valaki " + p.userId, KATEGORIAK[p.userId % 5], p.body));
         }
-
         return eredmeny;
     }
 
     async sajatBlogok() {
         var valasz = await fetch(API + "/blogok");
-        if (!valasz.ok) throw new Error("A saját blogok nem tölthetők be!");
-
         var adat = await valasz.json();
         var eredmeny = [];
 
@@ -41,8 +38,5 @@ class Szerver {
             headers: { "Content-type": "application/json" },
             body: JSON.stringify(adat)
         });
-
-        if (!valasz.ok) throw new Error("A szerver nem fogadta el az adatokat!");
-        return true;
     }
 }

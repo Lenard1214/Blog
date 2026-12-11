@@ -45,29 +45,6 @@ async function blogKuldes() {
     }
 }
 
-function kapcsolatKuldes() {
-    var email = ertek("#email", "");
-    var kukac = email.indexOf("@");
-    var pont = email.indexOf(".", kukac);
-
-    if (ertek("#nev", "") == "" || email == "" ||
-        ertek("#uzenetszoveg", "") == "") {
-        alert("Tölts ki minden mezőt!");
-    } else if (kukac < 1 || pont < kukac + 1 || pont == email.length - 1) {
-        alert("Adj meg egy érvényes e-mail címet!");
-    } else {
-        alert("Köszönjük a kapcsolatfelvételt!");
-    }
-}
-
-function otletKuldes() {
-    if (ertek("#otlet", "") == "") {
-        alert("Írd le az ötleted!");
-    } else {
-        alert("Köszönjük az ötletet!");
-    }
-}
-
 if (oldal == "fooldal") {
     lista.maximum = 3;
     betoltes("api");
