@@ -13,7 +13,6 @@ class Blog {
         this.setKategoria(kategoria);
         this.setTartalom(tartalom);
         this.setOlvasva(localStorage.getItem(kulcs + "o") == "true");
-        this.setErtekeles(Number(localStorage.getItem(kulcs + "p")));
     }
 
     getCim() {
@@ -55,15 +54,6 @@ class Blog {
     setOlvasva(ertek) {
         this.#olvasva = ertek;
     }
-
-    getErtekeles() {
-        return this.#ertekeles;
-    }
-
-    setErtekeles(ertek) {
-        this.#ertekeles = ertek;
-    }
-
     talal(kereses, kategoria, allapot) {
         var szoveg = (this.getCim() + this.getSzerzo() +
             this.getTartalom()).toLowerCase();
@@ -78,11 +68,6 @@ class Blog {
     olvasvaValt() {
         this.setOlvasva(!this.getOlvasva());
         localStorage.setItem(this.kulcs + "o", this.getOlvasva());
-    }
-
-    ertekel(pont) {
-        this.setErtekeles(pont);
-        localStorage.setItem(this.kulcs + "p", pont);
     }
 
     kartya() {
