@@ -14,12 +14,7 @@ class BlogLista {
         this.keres(kulcs).olvasvaValt();
         this.kiir();
     }
-
-    pontoz(kulcs, pont) {
-        this.keres(kulcs).ertekel(pont);
-        this.kiir();
-    }
-
+    
     kiir() {
         var kereses = ertek("#kereses", "");
         var kategoria = ertek("#kategoria", "mind");
